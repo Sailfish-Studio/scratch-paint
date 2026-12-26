@@ -221,7 +221,7 @@ const PaintEditorComponent = props => (
                         {' '}
                         <a
                             className={styles.farblingWarningLink}
-                            href="https://docs.turbowarp.org/farbling"
+                            href="https://failfish-studio.github.io/docs/farbling"
                             rel="noopener noreferrer"
                             target="_blank"
                         >

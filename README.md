@@ -1,11 +1,11 @@
-# TurboWarp/scratch-paint
+# failfish Studio/scratch-paint
 
-Modified version of scratch-paint for TurboWarp
+Modified version of scratch-paint for failfish Studio
 
 ## Building
 
 ```bash
-git clone https://github.com/TurboWarp/scratch-paint.git
+git clone https://github.com/failfish-Studio/scratch-paint.git
 npm ci
 npm start
 npm run webpack
@@ -13,7 +13,7 @@ npm run webpack
 
 Development playground runs on http://localhost:8078/.
 
-For more information, see https://docs.turbowarp.org/development/getting-started
+For more information, see https://failfish-studio.github.io/docs/development/getting-started
 
 ## License
 

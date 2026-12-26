@@ -1,5 +1,5 @@
 {
-  "name": "scratch-paint",
+  "name": "@failfish-studio/scratch-paint",
   "version": "2.1.61",
   "description": "Graphical User Interface for the Scratch 3.0 paint editor, which is used to make and edit sprites for use in projects.",
   "main": "./src/index.js",
@@ -16,10 +16,10 @@
   },
   "author": "Massachusetts Institute of Technology",
   "license": "GPL-3.0",
-  "homepage": "https://github.com/LLK/scratch-paint#readme",
+  "homepage": "https://failfish-studio.github.io/scratch-paint",
   "repository": {
     "type": "git",
-    "url": "https://github.com/LLK/scratch-paint.git"
+    "url": "https://github.com/failfish-Studio/scratch-paint.git"
   },
   "dependencies": {
     "@turbowarp/nanolog": "^1.0.1",
