@@ -7,7 +7,7 @@ import {createStore} from 'redux';
 import reducer from './reducers/combine-reducers';
 import {intlInitialState, IntlProvider} from './reducers/intl.js';
 import styles from './playground.css';
-import {loadFonts} from '@turbowarp/scratch-render-fonts';
+import {loadFonts} from '@failfish-studio/scratch-render-fonts';
 
 const appTarget = document.createElement('div');
 appTarget.setAttribute('class', styles.playgroundContainer);

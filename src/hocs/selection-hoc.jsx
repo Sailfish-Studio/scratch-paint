@@ -1,4 +1,4 @@
-import paper from '@turbowarp/paper';
+import paper from '@failfish-studio/paper';
 
 import PropTypes from 'prop-types';
 import React from 'react';

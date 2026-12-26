@@ -1,4 +1,4 @@
-import paper from '@turbowarp/paper';
+import paper from '@failfish-studio/paper';
 import Modes from '../../lib/modes';
 import {styleShape} from '../style-path';
 import {commitOvalToBitmap} from '../bitmap';
